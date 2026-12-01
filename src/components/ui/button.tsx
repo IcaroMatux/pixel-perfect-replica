@@ -16,6 +16,8 @@ const buttonVariants = cva(
         secondary: "bg-secondary text-secondary-foreground shadow-sm hover:bg-secondary/80",
         ghost: "hover:bg-accent hover:text-accent-foreground",
         link: "text-primary underline-offset-4 hover:underline",
+        chat: "border border-chat-border bg-chat-surface text-primary hover:bg-accent whitespace-normal text-left justify-between shadow-none",
+        send: "bg-primary text-primary-foreground hover:bg-primary/90 rounded-full shadow-none",
       },
       size: {
         default: "h-9 px-4 py-2",
