@@ -1,5 +1,5 @@
 import { Link } from '@tanstack/react-router';
-import { CalendarDays, Globe2, MessageCircle, RotateCcw, Tooth, ArrowUpRight } from 'lucide-react';
+import { CalendarDays, Globe2, MessageCircle, RotateCcw, Smile, ArrowUpRight } from 'lucide-react';
 import { useState } from 'react';
 import { Button } from '@/components/ui/button';
 import { Dialog, DialogContent, DialogDescription, DialogFooter, DialogHeader, DialogTitle } from '@/components/ui/dialog';
@@ -13,7 +13,7 @@ export function DemoHeader({ area }: { area: 'patient' | 'reception' | 'site' })
     <header className="app-header">
       <div className="header-inner">
         <Link to="/" search={{ area: 'patient' }} className="brand" aria-label={`${clinic.name}, início`}>
-          <span className="brand-mark"><Tooth strokeWidth={1.7} /></span>
+          <span className="brand-mark"><Smile strokeWidth={1.7} /></span>
           <span><strong>{clinic.name}</strong><small>{clinic.specialty} <span className="brand-divider">/</span> Fortaleza</small></span>
         </Link>
         <div className="header-actions"><span className="demo-label">DEMONSTRAÇÃO</span><Button variant="outline" className="reset-button" onClick={() => setResetOpen(true)}><RotateCcw /><span>Reiniciar demonstração</span></Button></div>
@@ -26,7 +26,7 @@ export function DemoHeader({ area }: { area: 'patient' | 'reception' | 'site' })
       </nav>
     </header>
     <Dialog open={resetOpen} onOpenChange={setResetOpen}><DialogContent><DialogHeader><DialogTitle>Reiniciar demonstração?</DialogTitle><DialogDescription>As conversas e alterações serão apagadas. Os dados de exemplo serão restaurados.</DialogDescription></DialogHeader><DialogFooter><Button variant="outline" onClick={() => setResetOpen(false)}>Cancelar</Button><Button onClick={() => { reset(); setResetOpen(false); }}>Reiniciar demonstração</Button></DialogFooter></DialogContent></Dialog>
-    <footer className="demo-footer"><span><strong>Base<span className="base-zero">01</span></strong><span className="footer-divider" />Demonstração criada pela Base01 <span className="footer-dot">·</span> Dados fictícios</span><span className="footer-right">Feito para cuidar de cada sorriso <Tooth /></span></footer>
+    <footer className="demo-footer"><span><strong>Base<span className="base-zero">01</span></strong><span className="footer-divider" />Demonstração criada pela Base01 <span className="footer-dot">·</span> Dados fictícios</span><span className="footer-right">Feito para cuidar de cada sorriso <Smile /></span></footer>
   </>;
 }
 export function ExampleBadge() { return <span className="example-badge">Dados de exemplo</span>; }

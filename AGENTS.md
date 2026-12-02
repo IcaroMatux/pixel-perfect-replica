@@ -28,3 +28,8 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+- Clinic-specific data lives only in `src/lib/clinic.ts`, so the demo can be reused for another clinic.
+- Demo state is client-side (React context plus localStorage), with no backend, because the demo must not store real patient data.
+- Schedule rules live in `src/lib/demo.ts` with tests in `src/test/demo-rules.test.ts`, so simulator and reception use one source of truth.

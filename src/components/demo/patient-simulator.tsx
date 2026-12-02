@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
-import { ArrowLeft, ArrowRight, Check, CheckCheck, ChevronDown, LockKeyhole, MessageCircle, MoreVertical, Send, Signal, BatteryFull, Wifi, Tooth, Clock3 } from 'lucide-react';
+import { ArrowLeft, ArrowRight, Check, CheckCheck, ChevronDown, LockKeyhole, MessageCircle, MoreVertical, Send, Signal, BatteryFull, Wifi, Smile, Clock3 } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
 import { clinic } from '@/lib/clinic';
@@ -88,7 +88,7 @@ export function PatientSimulator() {
     <div className="clock-control"><label htmlFor="clock-mode"><Clock3 />Simular horário</label><div className="select-wrapper"><select id="clock-mode" value={mode} onChange={e => setMode(e.target.value as ClockMode)}><option value="now">Agora</option><option value="tuesday-night">21h de terça</option><option value="sunday">Domingo 10h</option></select><ChevronDown /></div></div>
     <div className="phone">
       <div className="phone-status"><strong>{clock}</strong><span><Signal /><Wifi /><BatteryFull /></span></div>
-      <div className="chat-header"><ArrowLeft className="chat-back" /><span className="chat-avatar"><Tooth /></span><div><strong>{clinic.name}</strong><small><span className="chat-online-dot" /> Atendimento automático</small></div><MoreVertical className="chat-more" /></div>
+      <div className="chat-header"><ArrowLeft className="chat-back" /><span className="chat-avatar"><Smile /></span><div><strong>{clinic.name}</strong><small><span className="chat-online-dot" /> Atendimento automático</small></div><MoreVertical className="chat-more" /></div>
       <div className="chat-body" ref={scroll} role="log" aria-label="Conversa do paciente" aria-live="polite">
         <span className="chat-day">Hoje</span>
         <span className="chat-security"><LockKeyhole /> Conversa de demonstração · dados fictícios</span>
